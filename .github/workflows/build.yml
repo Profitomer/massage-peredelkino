@@ -36,6 +36,11 @@ jobs:
           test -f dist/blog/index.html
           test -f dist/kontakty/index.html
           test -f dist/blog/kak-prohodit-pervyy-seans/index.html
+          test -f dist/blog/obertyvanie-sertifikatami/index.html
+          grep -q 'Осталось найти курсы' dist/blog/obertyvanie-sertifikatami/index.html
+          for page in dist/blog/*/index.html; do
+            grep -q 'https://t.me/pro_massage_legko' "$page" || { echo "Missing Telegram link in $page"; exit 1; }
+          done
           test -f dist/rss.xml
           test -f dist/sitemap.xml
       - name: Publish to Cloudflare Pages
