@@ -11,6 +11,6 @@ const fmt = new Intl.DateTimeFormat('ru-RU',{day:'numeric',month:'long',year:'nu
 ---
 <BaseLayout title={post.data.title + ' | Массаж Переделкино'} description={post.data.description}>
   <article><section class="page-hero"><div class="wrap narrow"><a href="/blog/" class="back">← Все статьи</a><p class="eyebrow">{fmt.format(post.data.pubDate)}</p><h1>{post.data.title}</h1><p>{post.data.description}</p></div></section>
-  <div class="wrap narrow article"><Content /><hr /><p class="muted">Материал носит информационный характер и не заменяет консультацию врача.</p><a class="button button-primary" href="tel:+79859790879">Уточнить запись ↗</a></div>
+  <div class="wrap narrow article"><Content /><p class="muted">Больше материалов — в <a href="https://t.me/pro_massage_legko" target="_blank" rel="noopener noreferrer">Telegram-канале «Массаж Переделкино»</a>.</p><hr /><p class="muted">Материал носит информационный характер и не заменяет консультацию врача.</p><a class="button button-primary" href="tel:+79859790879">Уточнить запись ↗</a></div>
   </article>
 </BaseLayout>
