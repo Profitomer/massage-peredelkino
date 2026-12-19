@@ -212,3 +212,37 @@ h1,h2,h3,h4{line-height:1.2;margin-bottom:.35em}
  .dash-route .route-video-player video{height:auto;max-height:420px;aspect-ratio:16/9}
  .dash-route .route-video-card{padding:12px}
 }
+
+/* Shared booking menu and dedicated service pages. */
+.service-actions{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin-top:16px;min-width:0}
+.booking-menu{min-width:0}
+.booking-menu summary{cursor:pointer;list-style:none;width:100%;gap:8px;justify-content:center;min-height:44px;text-align:center}
+.booking-menu summary::-webkit-details-marker{display:none}
+.booking-menu summary::marker{content:""}
+.booking-chevron{font-size:1.05rem;line-height:1;transition:transform .15s}
+.booking-menu[open] .booking-chevron{transform:rotate(180deg)}
+.booking-options{display:grid;gap:4px;padding:5px;border:1px solid #d8e1d8;border-radius:10px;background:#fff;margin-top:5px}
+.booking-options a{display:flex;align-items:center;min-height:44px;padding:8px 10px;border-radius:6px;color:var(--forest);font-size:.84rem;font-weight:700;line-height:1.3}
+.booking-options a:hover,.booking-options a:focus-visible{background:#e9eee7;opacity:1}
+.booking-menu summary:focus-visible,.service-more:focus-visible,.booking-options a:focus-visible{outline:2px solid #ac795d;outline-offset:2px}
+.service-more{min-height:44px;justify-content:center;gap:6px;text-align:center}
+.price-tile .service-actions{margin-top:16px}
+.price-tile .price-footer{margin-top:auto}
+.list-row .service-actions{min-width:210px;margin-top:0}
+.service-detail{max-width:1000px;margin:0 auto;width:100%}
+.service-detail h1{font-size:clamp(1.9rem,4vw,3.35rem);line-height:1.2;overflow-wrap:break-word;margin:12px 0 24px}
+.service-detail-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,42px);align-items:start}
+.zone-figure{margin:0;min-width:0}
+.zone-figure img{display:block;width:100%;height:auto;border-radius:12px}
+.zone-figure figcaption{font-size:.77rem;color:var(--soft);margin-top:8px}
+.service-detail-copy h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:12px}
+.service-detail-copy p{line-height:1.65}
+.service-facts{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+.service-facts div{flex:1;min-width:130px;padding:12px 14px;background:#f1f3ee;border:1px solid var(--line);border-radius:10px}
+.service-facts dt{color:var(--soft);font-size:.77rem}
+.service-facts dd{margin:6px 0 0;font-weight:800;font-size:1.08rem}
+.service-booking-bottom{max-width:360px;margin:26px auto 0}
+.service-booking-bottom .booking-options{margin-top:7px}
+@media(min-width:481px) and (max-width:1050px){.price-tile .service-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
+@media(max-width:750px){.service-detail-grid{grid-template-columns:1fr}.service-detail-copy{padding:0}.list-row .service-actions{grid-column:2;min-width:0;max-width:320px;width:100%}.service-booking-bottom{max-width:none}}
+@media(max-width:490px){.list-row .service-actions{grid-column:1}.service-detail h1{font-size:1.9rem}}

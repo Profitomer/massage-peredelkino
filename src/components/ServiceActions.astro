@@ -1,0 +1,10 @@
+---
+import BookingMenu from './BookingMenu.astro';
+import { servicePath } from '../data/services';
+interface Props { id: string; name: string }
+const { id, name } = Astro.props;
+---
+<div class="service-actions">
+  <BookingMenu service={name} />
+  <a class="dash-btn dash-btn-outline service-more" href={servicePath(id)} aria-label={'Подробнее: ' + name}>Подробнее</a>
+</div>

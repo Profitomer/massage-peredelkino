@@ -33,6 +33,13 @@ jobs:
         run: |
           test -f dist/index.html
           test -f dist/uslugi/index.html
+          for service in spina sheya poyasnitsa telo; do
+            test -f "dist/uslugi/$service/index.html"
+            test -f "dist/images/services/$service.jpg"
+            grep -q 'Записаться' "dist/uslugi/$service/index.html"
+            grep -q 'wa.me/79859790879' "dist/uslugi/$service/index.html"
+            grep -q 't.me/+79859790879' "dist/uslugi/$service/index.html"
+          done
           test -f dist/blog/index.html
           test -f dist/kontakty/index.html
           test -f dist/blog/kak-prohodit-pervyy-seans/index.html

@@ -1,0 +1,7 @@
+export const services = [
+  {id:'spina',name:'Классический массаж спины',detail:'Массаж спины по отдельному протоколу.',zones:'От затылочной выйной линии до копчика.',duration:'45 минут',time:'45 мин',price:'3 000 ₽',cat:'/vitruvian-cat-ink.jpg',image:'/images/services/spina.jpg',imageAlt:'Котик с выделенной зоной массажа спины'},
+  {id:'sheya',name:'Массаж шейно-воротниковой зоны и рук',detail:'Шейно-воротниковая зона и верхние конечности по протоколу.',zones:'От затылочной выйной линии до нижних краёв лопаток, руки.',duration:'45–60 минут',time:'45–60 мин',price:'3 000 ₽',cat:'/vitruvian-cat-orange.jpg',image:'/images/services/sheya.jpg',imageAlt:'Котик с выделенными шейно-воротниковой зоной и руками'},
+  {id:'poyasnitsa',name:'Массаж пояснично-крестцового отдела и ног',detail:'Работа со стопами аппаратным способом согласно протоколу.',zones:'От нижних краёв лопаток до пяток, боковые области и нижние конечности.',duration:'45–60 минут',time:'45–60 мин',price:'3 000 ₽',cat:'/vitruvian-cat-etching.jpg',image:'/images/services/poyasnitsa.jpg',imageAlt:'Котик с выделенными пояснично-крестцовой областью и ногами'},
+  {id:'telo',name:'Общий массаж',detail:'Массаж тела по протоколу общего массажа.',zones:'Спина, руки, ноги, грудь и живот.',duration:'1,5–2 часа',time:'1,5–2 часа',price:'5 000 ₽',cat:'/vitruvian-cat-main.jpg',image:'/images/services/telo.jpg',imageAlt:'Котик спереди и сзади с выделенными зонами общего массажа'}
+];
+export const servicePath = (id: string) => '/uslugi/' + id + '/';

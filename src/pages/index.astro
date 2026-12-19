@@ -1,11 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-const services = [
-  {name:'Классический массаж спины',time:'45 мин',price:'3 000 ₽',cat:'/vitruvian-cat-ink.jpg'},
-  {name:'Массаж шейно-воротниковой зоны и рук',time:'45–60 мин',price:'3 000 ₽',cat:'/vitruvian-cat-orange.jpg'},
-  {name:'Массаж пояснично-крестцового отдела и ног',time:'45–60 мин',price:'3 000 ₽',cat:'/vitruvian-cat-etching.jpg'},
-  {name:'Общий массаж',time:'1,5–2 часа',price:'5 000 ₽',cat:'/vitruvian-cat-main.jpg'}
-];
+import { services } from '../data/services';
+import ServiceActions from '../components/ServiceActions.astro';
 ---
 <BaseLayout title="Классический массаж в Ново-Переделкино — Павел | Цены и запись" description="Павел, классический массаж в Ново-Переделкино. 4 услуги от 3 000 ₽. ТЦ «Лидер», Боровское шоссе, 27. Запись по телефону.">
   <div class="dash-wrap">
@@ -38,9 +34,10 @@ const services = [
         {services.map((s,i) => <div class="price-tile">
           <div class="price-heading"><span class="price-index">0{i+1}</span><img class="price-cat" src={s.cat} alt="" width="58" height="58" loading="lazy" aria-hidden="true" /></div><h3>{s.name}</h3>
           <div class="price-footer"><span>{s.time}</span><strong>{s.price}</strong></div>
+          <ServiceActions id={s.id} name={s.name} />
         </div>)}
       </div>
-      <div class="dash-footline"><span>Запись и уточнение свободного времени по телефону.</span><a href="tel:+79859790879">+7 985 979-08-79 ↗</a></div>
+      <div class="dash-footline"><span>Запись и уточнение свободного времени у администратора.</span><a href="tel:+79859790879">+7 985 979-08-79 ↗</a></div>
     </section>
 
     <section id="concept" class="dash-panel dash-section dash-concept">

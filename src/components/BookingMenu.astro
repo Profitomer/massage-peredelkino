@@ -1,0 +1,17 @@
+---
+const phone = '79859790879';
+const message = encodeURIComponent('Хочу на массаж');
+const choices = [
+  {label:'Позвонить',href:'tel:+' + phone},
+  {label:'Написать в WhatsApp',href:'https://wa.me/' + phone + '?text=' + message},
+  {label:'Написать в Telegram',href:'https://t.me/+' + phone + '?text=' + message}
+];
+interface Props { service?: string }
+const { service } = Astro.props;
+---
+<details class="booking-menu" name="booking">
+  <summary class="dash-btn" aria-label={service ? 'Записаться: ' + service : 'Записаться'}>Записаться <span aria-hidden="true" class="booking-chevron">⌄</span></summary>
+  <div class="booking-options">
+    {choices.map(({label,href}) => <a href={href}>{label}</a>)}
+  </div>
+</details>
